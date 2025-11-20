@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Control de Servicios</title>
+  <link rel="stylesheet" href="estilocontra.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+   <main>
+     <button onclick="window.history.back()" style="background:#007BFF;border:none;padding:10px 15px;border-radius:10px;cursor:pointer;color:white;font-size:20px;">
+    <i class="fa-solid fa-house"></i>
+</button>
+  <div class="container">
+    <header>
+      <div class="logo-container">
+        <img src="logo1.png" alt="Logo 1" class="logo">
+        <h1>Control de Servicios</h1>
+        <img src="logo1.png" alt="Logo 2" class="logo">
+      </div>
+    </header>
+
+    <main>
+      <form id="login-form">
+        <label for="password">Ingrese la contraseña:</label>
+        <input type="password" id="password" name="password" required>
+        <button type="submit">Enviar</button>
+      </form>
+    </main>
+
+    <script>
+      const loginForm = document.getElementById('login-form');
+      const passwordInput = document.getElementById('password');
+
+      loginForm.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const password = passwordInput.value;
+
+        if (password === 'sec123') {
+          window.location.href = 'pagina.html';
+        } else {
+          alert('Contraseña incorrecta. Inténtalo de nuevo.');
+        }
+      });
+    </script>
+  </div>
+</body>
+</html>

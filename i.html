@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login y Registro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+      <header>
+    <img src="logo1.png" alt="Logo" class="logo">
+    <h1>CONTROL DE SERVICIOS</h1>
+    </header>
+    <br>
+    
+    <div class="login-container">
+        <h1>Bienvenidos</h1>
+        <form id="loginForm" action="backend/login.php" method="POST">
+            <input type="email" name="email" placeholder="Correo electrónico" required>
+            <input type="password" name="password" placeholder="Contraseña" required>
+            <button id="BotonEnviar" type="submit">Ingresar</button>
+        </form>
+        <a href="contraseña.html">Ingresar como administrador</a>
+    </div>
+<footer>
+    <nav>
+      <a href="https://www.facebook.com/EscueladeSuboficialesSargentoCabral">Facebook</a>
+      <a href="https://www.instagram.com/escueladesuboficiales.esesc?igsh=MTZ6NjN5ZGVlYm5yaA==">Instagram</a>
+      <a href="nosotros.html">Creadores</a>
+    </nav>
+  </footer>
+    <script src="script.js"></script>
+</body>
+</html> 

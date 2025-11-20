@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>INSERTAR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="form-container">
+        <div class="form-box">
+            <h2>Registrar pelicula</h2>
+            <form id="registroForm" action="/backend/registrar.php" method="POST">
+                <input type="text" name="nombre" placeholder="Nombre completo" required>
+                <input type="email" name="email" placeholder="Correo electrónico" required>
+                <input type="password" name="password" placeholder="Contraseña" required>
+                <input type="password" name="confirmar_password" placeholder="Confirmar contraseña" required>
+                <button id="BotonEnvio" type="submit">Registrarse</button>
+            </form>
+            <p>¿Ya tienes cuenta? <a href="i.html">Inicia sesión</a></p>
+        </div>
+    </div>
+    <script src="scriptdos.js"></script>
+</body>
+</html>
+
+ 

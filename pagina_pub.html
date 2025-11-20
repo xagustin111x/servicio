@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONTROL DE SERVICIOS</title>
+  <link rel="stylesheet" href="style1.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <a href="i.html" class="btn-volver" id="btnVolver"><i class="fa fa-arrow-left"></i> Volver</a>
+    <img src="logo1.png" alt="Logo" class="logo">
+    <h1>CONTROL DE SERVICIOS</h1>
+    <nav>
+      <ul>
+        <li><a href="backend/lista_servicios/listaserv.php" onclick="showSection('lista_servicios')">lista de ser(s)</a></li>
+        <li><a href="backend/lista.php" onclick="showSection('lista_aapp')">Lista de AAPP</a></li>
+      </ul>
+    </nav>
+  </header>
+  <br><br><br>
+
+  <div class="mision">
+
+  <p>MISIÓN PARTICULAR DEL SERVICIO DE VIGILANCIA*
+
+La misión del servicio de vigilancia es proporcionar un entorno seguro y protegido para todo el personal de la sección electrónica e informática. Nuestro compromiso es garantizar la seguridad de cada miembro del equipo y sus bienes a través de una vigilancia profesional y efectiva.
+
+A través de esta página web, buscamos mantener todo en orden y facilitar el control del personal en relación con sus servicios. Cada AP tendrá acceso a información clara y precisa sobre sus responsabilidades y servicios.
+
+Estamos dedicados a crear un espacio donde todos se instruyan y puedan desempeñar sus labores con determinacion. trabajamos para asegurar el bienestar de nuestra sección.</p>
+  </div>
+  
+  <footer>
+    <nav>
+      <a href="https://www.facebook.com/EscueladeSuboficialesSargentoCabral">Facebook</a>
+      <a href="https://www.instagram.com/escueladesuboficiales.esesc?igsh=MTZ6NjN5ZGVlYm5yaA==">Instagram</a>
+      <a href="nosotros.html?origen=user">Nosotros</a>
+
+    </nav>
+  </footer>
+
+  <script>
+    function showSection(sectionId) {
+      // Ocultar todas las secciones
+      document.querySelectorAll('main section').forEach(section => {
+        section.style.display = 'none';
+      });
+
+      // Mostrar la sección seleccionada
+      document.getElementById(sectionId).style.display = 'block';
+    }
+  </script>
+  <style>
+      /* Botón Volver */
+      .btn-volver {
+          top: 20px;
+          left: 20px;
+          background-color: #007bff;
+          color: #fff;
+          padding: 10px 15px;
+          border-radius: 5px;
+          text-decoration: none;
+          font-weight: bold;
+      }
+      .btn-volver:hover {
+          background-color: #0056b3;
+      }
+    
+    .mision {
+  background: rgba(240, 248, 255, 0.2); /* fondo celeste muy suave */
+  border: 3px solid #00bfff; /* borde celeste brillante */
+  border-radius: 20px; /* bordes redondeados */
+  padding: 25px;
+  margin: 40px auto;
+  max-width: 900px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4); /* efecto glow celeste */
+  backdrop-filter: blur(6px); /* efecto de vidrio */
+  text-align: justify;
+  font-family: 'Poppins', sans-serif; /* fuente moderna */
+  color: #e8f6ff; /* texto celeste muy claro */
+  background-color: rgba(0, 0, 20, 0.7); /* leve fondo oscuro para contraste */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mision:hover {
+  transform: scale(1.02); /* leve efecto al pasar el mouse */
+  box-shadow: 0 0 30px rgba(0, 191, 255, 0.7);
+}
+
+.mision p {
+  font-size: 1.3rem; /* texto más grande */
+  line-height: 1.8;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+  </style>
+</body>
+</html>

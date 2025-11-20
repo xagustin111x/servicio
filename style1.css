@@ -1,0 +1,197 @@
+/* Fuente y fondo general */
+body {
+  background: linear-gradient(to right, #ffffff);
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Encabezado */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #ADD8E6, #4682B4);
+  backdrop-filter: blur(10px);
+  box-shadow: 16 4px 12px rgba(255, 230, 0, 0.863);
+  padding: 15px 40px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  animation: fadeInDown 0.8s ease-in-out;
+}
+
+/* Animación de aparición del header */
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Logo animado */
+.logo {
+  width: 75px;
+  height: 75px;
+  animation: float 3s ease-in-out infinite, shine 4s infinite linear;
+}
+
+/* Flotación del logo */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Efecto de brillo dinámico */
+@keyframes shine {
+  0% {
+    filter: drop-shadow(0 0 0px #fff);
+  }
+  50% {
+    filter: drop-shadow(0 0 8px #fff);
+  }
+  100% {
+    filter: drop-shadow(0 0 0px #fff);
+  }
+}
+
+/* Título principal */
+header h1 {
+  color: #fffffff6;
+  font-size: 48px;
+  text-transform: uppercase;
+  letter-spacing: px;
+  margin: 0;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Barra de navegación */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Enlaces de navegación */
+nav ul li a {
+  color: rgba(255, 255, 255, 0.568);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Efecto hover para los enlaces */
+nav ul li a:hover {
+  background: white;
+  color: #ffa600;
+  box-shadow: 0 4px 12px rgb(255, 255, 255);
+  transform: scale(1.00);
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(to right, #4682B4, #ADD8E6, #4682B4);
+  backdrop-filter: blur(10px);
+  padding: 15px 20px;
+  text-align: center;
+  margin-top: auto;
+  box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Enlaces del footer */
+footer nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Efecto hover en footer */
+footer nav a:hover {
+  color: #FFD700;
+}
+
+/* Animación fadeIn para títulos */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsividad para móviles */
+@media screen and (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  .logo {
+    width: 55px;
+    height: 55px;
+  }
+}
+.btn-casita {
+      position: fixed;
+      bottom: 20px;           /* Distancia desde abajo */
+      left: 20px;            /* Distancia desde la izquierda */
+      background-color: #007bff; /* Azul moderno */
+      color: white;
+      border: none;
+      border-radius: 50%;    /* Botón redondo */
+      width: 45px;           /* Tamaño pequeño */
+      height: 45px;
+      font-size: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+      z-index: 999; /* Siempre visible */
+    }
+
+    /* Efecto hover */
+    .btn-casita:hover {
+      background-color: #0056b3; /* Azul más oscuro */
+      transform: scale(1.1); /* Pequeño zoom */
+    }
+    
